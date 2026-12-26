@@ -2,7 +2,7 @@
 
 Find broken links in Markdown before your docs quietly rot.
 
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 ![Build](https://img.shields.io/github/actions/workflow/status/PerryLink/markdown-link-checker/test.yml?branch=main&label=build)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/markdown-link-checker&type=Date)](https://star-history.com/#PerryLink/markdown-link-checker&Date)
@@ -22,7 +22,7 @@ Find broken links in Markdown before your docs quietly rot.
 ## Quick Start
 
 ```bash
-pip install markdown-link-checker
+pip install git+https://github.com/PerryLink/markdown-link-checker.git
 markdown-link-checker README.md
 ```
 
@@ -64,7 +64,7 @@ Apache License 2.0
 
 在文档链接悄悄腐烂之前，提前找出 Markdown 中的失效链接。
 
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-Apache%202.0-green)
 ![Build](https://img.shields.io/github/actions/workflow/status/PerryLink/markdown-link-checker/test.yml?branch=main&label=build)
 [![Star History Chart](https://api.star-history.com/svg?repos=PerryLink/markdown-link-checker&type=Date)](https://star-history.com/#PerryLink/markdown-link-checker&Date)
@@ -84,7 +84,7 @@ Apache License 2.0
 ## 极速开始
 
 ```bash
-pip install markdown-link-checker
+pip install git+https://github.com/PerryLink/markdown-link-checker.git
 markdown-link-checker README.md
 ```
 
